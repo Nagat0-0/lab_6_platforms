@@ -1,0 +1,73 @@
+{
+  "ResearchTopic": "Легенди футболу",
+  "Duration": 2,
+  "Publications": [
+    {
+      "Title": "Бомбардирські рекорди Ліги Чемпіонів",
+      "Author": {
+        "FirstName": "Кріштіану",
+        "LastName": "Роналду",
+        "BirthDate": "1985-02-05T00:00:00",
+        "BirthYear": 1985
+      },
+      "PublicationDate": "2023-05-10T00:00:00"
+    },
+    {
+      "Title": "Еволюція тактики 2000-х",
+      "Author": {
+        "FirstName": "Андрій",
+        "LastName": "Шевченко",
+        "BirthDate": "1976-09-29T00:00:00",
+        "BirthYear": 1976
+      },
+      "PublicationDate": "2021-08-24T00:00:00"
+    },
+    {
+      "Title": "Test",
+      "Author": {
+        "FirstName": "Ігор",
+        "LastName": "Яцько",
+        "BirthDate": "2006-01-01T00:00:00",
+        "BirthYear": 2006
+      },
+      "PublicationDate": "2026-01-01T00:00:00"
+    },
+    {
+      "Title": "Test",
+      "Author": {
+        "FirstName": "Ігор",
+        "LastName": "Яцько",
+        "BirthDate": "2006-01-01T00:00:00",
+        "BirthYear": 2006
+      },
+      "PublicationDate": "2026-01-01T00:00:00"
+    }
+  ],
+  "Participants": [
+    {
+      "FirstName": "Андрій",
+      "LastName": "Шевченко",
+      "BirthDate": "1976-09-29T00:00:00",
+      "BirthYear": 1976
+    },
+    {
+      "FirstName": "Кріштіану",
+      "LastName": "Роналду",
+      "BirthDate": "1985-02-05T00:00:00",
+      "BirthYear": 1985
+    }
+  ],
+  "LatestPaper": {
+    "Title": "Test",
+    "Author": {
+      "FirstName": "Ігор",
+      "LastName": "Яцько",
+      "BirthDate": "2006-01-01T00:00:00",
+      "BirthYear": 2006
+    },
+    "PublicationDate": "2026-01-01T00:00:00"
+  },
+  "Organization": "FIFA",
+  "RegistrationNumber": 777,
+  "Name": "FIFA"
+}
