@@ -349,56 +349,16 @@ public class ResearchTeam : Team, IEnumerable, IComparer<ResearchTeam>
         }
     }
 
-    public static bool Save(string filename, ResearchTeam obj)
+        public static bool Save(string filename, ResearchTeam obj)
     {
-        StreamWriter? sw = null;
-        try
-        {
-            sw = new StreamWriter(filename);
-            string json = JsonConvert.SerializeObject(obj, Formatting.Indented);
-            sw.Write(json);
-            return true;
-        }
-        catch
-        {
-            return false;
-        }
-        finally
-        {
-            sw?.Close();
-        }
+        return obj.Save(filename);
     }
 
     public static bool Load(string filename, ResearchTeam obj)
     {
-        StreamReader? sr = null;
-        try
-        {
-            sr = new StreamReader(filename);
-            string json = sr.ReadToEnd();
-            
-            ResearchTeam? temp = JsonConvert.DeserializeObject<ResearchTeam>(json);
-            if (temp != null)
-            {
-                obj.ResearchTopic = temp.ResearchTopic;
-                obj.Organization = temp.Organization;
-                obj.RegistrationNumber = temp.RegistrationNumber;
-                obj.Duration = temp.Duration;
-                obj.Participants = temp.Participants;
-                obj.Publications = temp.Publications;
-            }
-            return true;
-        }
-        catch
-        {
-            return false;
-        }
-        finally
-        {
-            sr?.Close();
-        }
+        return obj.Load(filename);
     }
-
+    
     public bool AddFromConsole()
     {
         Console.WriteLine("Введіть дані публікації (формат: Назва, Ім'я, Прізвище, Рік народження, Рік публікації).");
